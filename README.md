@@ -17,4 +17,4 @@
 
 ## 📫 Contato
 - Email: henrique.nogueira.ribeiro@escola.pr.gov.br  
-- GitHub: [https://github.com/hrickribeiros](link)
+- GitHub: [https://github.com/hrickribeiros](https://github.com/hrickribeiros)
