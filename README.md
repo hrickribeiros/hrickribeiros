@@ -16,7 +16,7 @@
 
 ## 📫 Contato
 - Email: henrique.nogueira.ribeiro@escola.pr.gov.br  
-- GitHub:[https://github.com/hrickribeiros] 
+- GitHub: [(https://github.com/hrickribeiros)]
 
 ---
 ✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
