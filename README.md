@@ -12,9 +12,8 @@
 - Ferramentas: Git, VS Code, Docker  
 
 ## 📂 Projetos em destaque
-- [Sistema de Biblioteca](link) – CRUD completo em Java com MySQL  
-- [Aplicativo de Tarefas](link) – Frontend em React integrado a API REST  
+- [Sistema de Compras]([link](https://github.com/hrickribeiros/mobile-3ds)) – Desenvolvido em JavaScript, feito para dispositivos mobile
 
 ## 📫 Contato
 - Email: henrique.nogueira.ribeiro@escola.pr.gov.br  
-- GitHub: [https://github.com/hrickribeiros](https://github.com/hrickribeiros)
+- GitHub: [GitHub](https://github.com/hrickribeiros)
