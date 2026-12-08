@@ -20,3 +20,5 @@
 
 ---
 ✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
+
+<img align='center' src="https://github.com/hrickribeiros/hrickribeiros/blob/main/octocat-1796729997098.png" width="215">
