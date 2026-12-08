@@ -12,7 +12,7 @@
 - Ferramentas: Git, VS Code, Docker  
 
 ## 📂 Projetos em destaque
-- [Sistema de Compras]([https://github.com/hrickribeiros/mobile-3ds]) – Desenvolvido em JavaScript, feito para dispositivos mobile
+- [Sistema de Compras]([https://github.com/hrickribeiros/mobile-3ds) – Desenvolvido em JavaScript, feito para dispositivos mobile
 
 ## 📫 Contato
 - Email: henrique.nogueira.ribeiro@escola.pr.gov.br  
