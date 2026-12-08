@@ -1,4 +1,4 @@
-# 👋 Olá, eu Henrique Ribeiro
+# 👋 Olá, eu sou Henrique Ribeiro
 <img align='center' src="https://github.com/hrickribeiros/hrickribeiros/blob/main/octocat-1796729997098.png" width="215">
 
 ## 🚀 Sobre mim
