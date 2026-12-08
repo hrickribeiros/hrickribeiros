@@ -1,4 +1,5 @@
 # 👋 Olá, eu Henrique Ribeiro
+<img align='center' src="https://github.com/hrickribeiros/hrickribeiros/blob/main/octocat-1796729997098.png" width="215">
 
 ## 🚀 Sobre mim
 - 🎓 Estudante de Desenvolvimento de Sistemas  
@@ -20,5 +21,3 @@
 
 ---
 ✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
-
-<img align='center' src="https://github.com/hrickribeiros/hrickribeiros/blob/main/octocat-1796729997098.png" width="215">
